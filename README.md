@@ -28,4 +28,4 @@
 
 В выборке только завершённые заборы. Причины опозданий и переносы окон по этим данным определить нельзя.
 
-[Как запустить](docs/RUN.md) · [Поля и метрики](docs/DATA_DICTIONARY.md) · [Результаты](results/) · [Динамика по месяцам](results/monthly_priority.png)
+[Поля и метрики](docs/DATA_DICTIONARY.md) · [Результаты](results/) · [Динамика по месяцам](results/monthly_priority.png)

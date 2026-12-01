@@ -1,0 +1,18 @@
+{
+  "dataset": "LaDe-P, Jilin",
+  "authors": "Lixia Wu et al. (2023)",
+  "dataset_page": "https://huggingface.co/datasets/Cainiao-AI/LaDe",
+  "file_page": "https://huggingface.co/datasets/Cainiao-AI/LaDe/blob/main/pickup/pickup_jl.csv",
+  "paper": "https://arxiv.org/abs/2306.10675",
+  "retrieved_on": "2026-11-16",
+  "revision_at_access": "be2cec02775cafc8d52230303f32134382bcc50b",
+  "download_url": "https://huggingface.co/datasets/Cainiao-AI/LaDe/resolve/be2cec02775cafc8d52230303f32134382bcc50b/pickup/pickup_jl.csv",
+  "sha256": "ac5b9f76605b544bd19d79703d137c8656c5395dfaeeb297e3b10ea6b30c3eb1",
+  "file_bytes": 43801745,
+  "source_grain": "one completed package pickup task",
+  "source_rows": 261801,
+  "source_columns": 19,
+  "license_note": "Dataset card labels Apache-2.0; paper states CC BY-NC 4.0. Preserve attribution; original CSV is not included in the repository. See NOTICE.md.",
+  "actual_year": "not supplied in timestamps; do not infer",
+  "technical_year_for_interval_arithmetic": 2000
+}

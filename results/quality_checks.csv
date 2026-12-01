@@ -1,0 +1,12 @@
+check_name,affected_count
+duplicate_city_order_keys,0
+rows_missing_core_values,0
+rows_pickup_before_accept,0
+rows_reversed_window,0
+rows_ds_mismatch,0
+rows_invalid_for_timing,0
+raw_fact_row_count_difference,0
+rows_without_matching_aoi,0
+rows_missing_pickup_gps_time,42053
+rows_missing_accept_gps_time,81832
+aoi_ids_seen_in_multiple_regions,16

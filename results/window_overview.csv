@@ -1,0 +1,2 @@
+completed_pickups,couriers,regions,late_pickups,early_pickups,within_window_pickups,late_pct,within_window_pct,completed_by_deadline_pct,median_completion_minutes
+261801,665,15,514,75841,185446,0.196,70.835,99.804,92

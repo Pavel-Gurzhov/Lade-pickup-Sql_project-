@@ -1,0 +1,5 @@
+-- Путь к CSV указан относительно корня проекта.
+BEGIN;
+TRUNCATE TABLE lade_raw.pickups;
+\copy lade_raw.pickups FROM 'data/raw/pickup_jl.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
+COMMIT;

@@ -1,0 +1,12 @@
+\set ON_ERROR_STOP on
+\ir 01_schema.sql
+\ir 02_load.psql
+\ir 03_model.sql
+\ir 04_source_profile.sql
+\ir 05_quality_checks.sql
+\ir 06_window_overview.sql
+\ir 07_region_priority.sql
+\ir 08_monthly_stability.sql
+\ir 09_window_sensitivity.sql
+\ir 10_acceptance_timing.sql
+\ir 11_exclude_july.sql
